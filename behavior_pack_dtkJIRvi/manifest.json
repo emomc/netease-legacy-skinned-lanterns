@@ -1,0 +1,39 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Steven-Baez legacy-skinned-lanterns port: 108 decorative lantern blocks.",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "Legacy Skinned Lanterns - Behavior",
+        "uuid": "977ecb27-8434-4049-80c2-4b3c0bda243b",
+        "version": [
+            1,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "data",
+            "uuid": "abc12b28-e48b-443d-bfa5-850778cee61f",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ],
+    "dependencies": [
+        {
+            "uuid": "03a43a74-f0a2-4c10-8c3b-9c7be9abe07d",
+            "version": [
+                1,
+                0,
+                1
+            ]
+        }
+    ]
+}

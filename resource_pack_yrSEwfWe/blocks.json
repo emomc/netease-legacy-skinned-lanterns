@@ -1,0 +1,327 @@
+{
+  "format_version": "1.21.40",
+  "emomcgddl:bee_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:bee_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:blinky_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:blinky_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:blue_jellyfish_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:blue_jellyfish_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:clyde_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:clyde_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:creeper_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:creeper_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ghost_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ghost_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:guardian_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:guardian_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:honey_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:honey_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:inky_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:inky_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:jack_o_lantern_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:jack_o_lantern_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:jellyfish_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:jellyfish_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_black_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_black_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_blue_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_blue_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_brown_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_brown_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_cyan_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_cyan_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_gray_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_gray_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_green_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_green_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_light_blue_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_light_blue_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_light_gray_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_light_gray_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_lime_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_lime_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_magenta_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_magenta_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_orange_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_orange_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_pink_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_pink_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_purple_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_purple_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_red_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_red_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_white_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_white_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_yellow_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:ornament_yellow_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:pacman_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:pacman_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_black_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_black_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_blue_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_blue_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_brown_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_brown_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_cyan_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_cyan_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_gray_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_gray_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_green_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_green_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_light_blue_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_light_blue_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_light_gray_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_light_gray_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_lime_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_lime_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_magenta_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_magenta_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_orange_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_orange_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_pink_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_pink_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_purple_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_purple_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_white_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_white_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_yellow_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:paper_yellow_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:pinky_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:pinky_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:present_green_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:present_green_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:present_red_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:present_red_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:pufferfish_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:pufferfish_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:skeleton_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:skeleton_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:slime_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:slime_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:snowman_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:snowman_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:tiny_potato_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:tiny_potato_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:wither_skeleton_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:wither_skeleton_soul_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:zombie_lantern_block": {
+    "sound": "lantern"
+  },
+  "emomcgddl:zombie_soul_lantern_block": {
+    "sound": "lantern"
+  }
+}

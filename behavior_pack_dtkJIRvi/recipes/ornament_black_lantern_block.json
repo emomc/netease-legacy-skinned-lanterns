@@ -1,0 +1,37 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcgddl:ornament_black_lantern_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:lantern"
+      },
+      {
+        "item": "minecraft:iron_nugget"
+      },
+      {
+        "item": "minecraft:black_stained_glass"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:lantern"
+      },
+      {
+        "item": "minecraft:iron_nugget"
+      },
+      {
+        "item": "minecraft:black_stained_glass"
+      }
+    ],
+    "result": {
+      "item": "emomcgddl:ornament_black_lantern_block",
+      "count": 1
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.40",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "emomcgddl:ghost_lantern_block"
+    },
+    "tags": [
+      "crafting_table"
+    ],
+    "unlock": [
+      {
+        "item": "minecraft:lantern"
+      },
+      {
+        "item": "minecraft:phantom_membrane"
+      }
+    ],
+    "ingredients": [
+      {
+        "item": "minecraft:lantern"
+      },
+      {
+        "item": "minecraft:phantom_membrane"
+      }
+    ],
+    "result": {
+      "item": "emomcgddl:ghost_lantern_block",
+      "count": 1
+    }
+  }
+}

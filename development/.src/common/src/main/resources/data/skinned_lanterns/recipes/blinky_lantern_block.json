@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "skinned_lanterns:ghost_lantern_block"
+    },
+    {
+      "item": "minecraft:red_dye"
+    }
+  ],
+  "result": {
+    "item": "skinned_lanterns:blinky_lantern_block",
+    "count": 1
+  }
+}

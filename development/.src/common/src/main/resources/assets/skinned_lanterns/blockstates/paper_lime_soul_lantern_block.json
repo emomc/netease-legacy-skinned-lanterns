@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "hanging=false": { "model": "skinned_lanterns:block/paper_lime_lantern_block" },
+    "hanging=true": { "model": "skinned_lanterns:block/paper_lime_lantern_hanging_block" }
+  }
+}

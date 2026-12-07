@@ -1,0 +1,330 @@
+{
+  "resource_pack_name": "legacy_skinned_lanterns",
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "sl_bee_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/bee_lantern_block"
+    },
+    "sl_bee_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/bee_soul_lantern_block"
+    },
+    "sl_blinky_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/blinky_lantern_block"
+    },
+    "sl_blinky_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/blinky_soul_lantern_block"
+    },
+    "sl_blue_jellyfish_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/blue_jellyfish_lantern_block"
+    },
+    "sl_blue_jellyfish_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/blue_jellyfish_soul_lantern_block"
+    },
+    "sl_clyde_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/clyde_lantern_block"
+    },
+    "sl_clyde_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/clyde_soul_lantern_block"
+    },
+    "sl_creeper_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/creeper_lantern_block"
+    },
+    "sl_creeper_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/creeper_soul_lantern_block"
+    },
+    "sl_ghost_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ghost_lantern_block"
+    },
+    "sl_ghost_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ghost_soul_lantern_block"
+    },
+    "sl_guardian_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/guardian_lantern_block"
+    },
+    "sl_guardian_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/guardian_soul_lantern_block"
+    },
+    "sl_honey_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/honey_lantern_block"
+    },
+    "sl_honey_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/honey_soul_lantern_block"
+    },
+    "sl_inky_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/inky_lantern_block"
+    },
+    "sl_inky_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/inky_soul_lantern_block"
+    },
+    "sl_jack_o_lantern_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/jack_o_lantern_lantern_block"
+    },
+    "sl_jack_o_lantern_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/jack_o_lantern_soul_lantern_block"
+    },
+    "sl_jellyfish_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/jellyfish_lantern_block"
+    },
+    "sl_jellyfish_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/jellyfish_soul_lantern_block"
+    },
+    "sl_ornament_black_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_black_lantern_block"
+    },
+    "sl_ornament_black_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_black_soul_lantern_block"
+    },
+    "sl_ornament_blue_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_blue_lantern_block"
+    },
+    "sl_ornament_blue_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_blue_soul_lantern_block"
+    },
+    "sl_ornament_brown_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_brown_lantern_block"
+    },
+    "sl_ornament_brown_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_brown_soul_lantern_block"
+    },
+    "sl_ornament_cyan_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_cyan_lantern_block"
+    },
+    "sl_ornament_cyan_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_cyan_soul_lantern_block"
+    },
+    "sl_ornament_gray_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_gray_lantern_block"
+    },
+    "sl_ornament_gray_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_gray_soul_lantern_block"
+    },
+    "sl_ornament_green_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_green_lantern_block"
+    },
+    "sl_ornament_green_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_green_soul_lantern_block"
+    },
+    "sl_ornament_light_blue_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_light_blue_lantern_block"
+    },
+    "sl_ornament_light_blue_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_light_blue_soul_lantern_block"
+    },
+    "sl_ornament_light_gray_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_light_gray_lantern_block"
+    },
+    "sl_ornament_light_gray_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_light_gray_soul_lantern_block"
+    },
+    "sl_ornament_lime_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_lime_lantern_block"
+    },
+    "sl_ornament_lime_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_lime_soul_lantern_block"
+    },
+    "sl_ornament_magenta_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_magenta_lantern_block"
+    },
+    "sl_ornament_magenta_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_magenta_soul_lantern_block"
+    },
+    "sl_ornament_orange_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_orange_lantern_block"
+    },
+    "sl_ornament_orange_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_orange_soul_lantern_block"
+    },
+    "sl_ornament_pink_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_pink_lantern_block"
+    },
+    "sl_ornament_pink_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_pink_soul_lantern_block"
+    },
+    "sl_ornament_purple_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_purple_lantern_block"
+    },
+    "sl_ornament_purple_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_purple_soul_lantern_block"
+    },
+    "sl_ornament_red_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_red_lantern_block"
+    },
+    "sl_ornament_red_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_red_soul_lantern_block"
+    },
+    "sl_ornament_white_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_white_lantern_block"
+    },
+    "sl_ornament_white_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_white_soul_lantern_block"
+    },
+    "sl_ornament_yellow_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_yellow_lantern_block"
+    },
+    "sl_ornament_yellow_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/ornament_yellow_soul_lantern_block"
+    },
+    "sl_pacman_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/pacman_lantern_block"
+    },
+    "sl_pacman_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/pacman_soul_lantern_block"
+    },
+    "sl_paper_black_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_black_lantern_block"
+    },
+    "sl_paper_black_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_black_soul_lantern_block"
+    },
+    "sl_paper_blue_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_blue_lantern_block"
+    },
+    "sl_paper_blue_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_blue_soul_lantern_block"
+    },
+    "sl_paper_brown_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_brown_lantern_block"
+    },
+    "sl_paper_brown_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_brown_soul_lantern_block"
+    },
+    "sl_paper_cyan_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_cyan_lantern_block"
+    },
+    "sl_paper_cyan_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_cyan_soul_lantern_block"
+    },
+    "sl_paper_gray_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_gray_lantern_block"
+    },
+    "sl_paper_gray_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_gray_soul_lantern_block"
+    },
+    "sl_paper_green_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_green_lantern_block"
+    },
+    "sl_paper_green_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_green_soul_lantern_block"
+    },
+    "sl_paper_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_lantern_block"
+    },
+    "sl_paper_light_blue_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_light_blue_lantern_block"
+    },
+    "sl_paper_light_blue_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_light_blue_soul_lantern_block"
+    },
+    "sl_paper_light_gray_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_light_gray_lantern_block"
+    },
+    "sl_paper_light_gray_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_light_gray_soul_lantern_block"
+    },
+    "sl_paper_lime_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_lime_lantern_block"
+    },
+    "sl_paper_lime_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_lime_soul_lantern_block"
+    },
+    "sl_paper_magenta_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_magenta_lantern_block"
+    },
+    "sl_paper_magenta_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_magenta_soul_lantern_block"
+    },
+    "sl_paper_orange_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_orange_lantern_block"
+    },
+    "sl_paper_orange_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_orange_soul_lantern_block"
+    },
+    "sl_paper_pink_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_pink_lantern_block"
+    },
+    "sl_paper_pink_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_pink_soul_lantern_block"
+    },
+    "sl_paper_purple_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_purple_lantern_block"
+    },
+    "sl_paper_purple_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_purple_soul_lantern_block"
+    },
+    "sl_paper_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_soul_lantern_block"
+    },
+    "sl_paper_white_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_white_lantern_block"
+    },
+    "sl_paper_white_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_white_soul_lantern_block"
+    },
+    "sl_paper_yellow_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_yellow_lantern_block"
+    },
+    "sl_paper_yellow_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/paper_yellow_soul_lantern_block"
+    },
+    "sl_pinky_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/pinky_lantern_block"
+    },
+    "sl_pinky_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/pinky_soul_lantern_block"
+    },
+    "sl_present_green_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/present_green_lantern_block"
+    },
+    "sl_present_green_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/present_green_soul_lantern_block"
+    },
+    "sl_present_red_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/present_red_lantern_block"
+    },
+    "sl_present_red_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/present_red_soul_lantern_block"
+    },
+    "sl_pufferfish_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/pufferfish_lantern_block"
+    },
+    "sl_pufferfish_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/pufferfish_soul_lantern_block"
+    },
+    "sl_skeleton_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/skeleton_lantern_block"
+    },
+    "sl_skeleton_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/skeleton_soul_lantern_block"
+    },
+    "sl_slime_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/slime_lantern_block"
+    },
+    "sl_slime_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/slime_soul_lantern_block"
+    },
+    "sl_snowman_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/snowman_lantern_block"
+    },
+    "sl_snowman_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/snowman_soul_lantern_block"
+    },
+    "sl_tiny_potato_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/tiny_potato_lantern_block"
+    },
+    "sl_tiny_potato_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/tiny_potato_soul_lantern_block"
+    },
+    "sl_wither_skeleton_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/wither_skeleton_lantern_block"
+    },
+    "sl_wither_skeleton_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/wither_skeleton_soul_lantern_block"
+    },
+    "sl_zombie_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/zombie_lantern_block"
+    },
+    "sl_zombie_soul_lantern_block": {
+      "textures": "textures/blocks/skinned_lanterns/zombie_soul_lantern_block"
+    }
+  }
+}

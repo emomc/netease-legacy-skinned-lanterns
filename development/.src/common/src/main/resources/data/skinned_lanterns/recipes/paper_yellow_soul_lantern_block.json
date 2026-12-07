@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "skinned_lanterns:paper_white_soul_lantern_block"
+    },
+    {
+      "item": "minecraft:yellow_dye"
+    }
+  ],
+  "result": {
+    "item": "skinned_lanterns:paper_yellow_soul_lantern_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+    "format_version": 2,
+    "header": {
+        "description": "Textures and converted Java Edition models for 108 legacy-skinned lantern blocks.",
+        "min_engine_version": [
+            1,
+            18,
+            0
+        ],
+        "name": "Legacy Skinned Lanterns - Resources",
+        "uuid": "03a43a74-f0a2-4c10-8c3b-9c7be9abe07d",
+        "version": [
+            1,
+            0,
+            1
+        ]
+    },
+    "modules": [
+        {
+            "type": "resources",
+            "uuid": "25beae6c-00e4-4a73-9753-42928d70ef34",
+            "version": [
+                1,
+                0,
+                0
+            ]
+        }
+    ]
+}

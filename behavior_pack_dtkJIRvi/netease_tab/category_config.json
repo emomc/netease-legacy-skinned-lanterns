@@ -1,0 +1,10 @@
+{
+  "category": [
+    {
+      "name": "skinned_lanterns",
+      "labelText": "itemCategory.name.skinned_lanterns",
+      "icon": "textures/ui/skinned_lanterns_tab",
+      "sort_by_identifier": false
+    }
+  ]
+}
